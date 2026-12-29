@@ -1,0 +1,27 @@
+{
+  "CS301": {
+    "name": "Data Structures",
+    "available": true,
+    "prerequisites": ["CS201"]
+  },
+  "CS401": {
+    "name": "Advanced Algorithms",
+    "available": true,
+    "prerequisites": ["CS301"]
+  },
+  "CS402": {
+    "name": "Artificial Intelligence",
+    "available": false,
+    "prerequisites": ["CS301"]
+  },
+  "CS501": {
+    "name": "Machine Learning",
+    "available": true,
+    "prerequisites": ["CS402"]
+  },
+  "CS502": {
+    "name": "Computer Vision",
+    "available": true,
+    "prerequisites": ["CS501", "CS402"]
+  }
+}
